@@ -20,7 +20,7 @@
 <header class="site-header">
   <div class="shell nav">
     <a class="brand" href="./" aria-label="Syber Trails home"><img src="assets/icon.png" alt="" width="42" height="42"><img class="wordmark" src="assets/wordmark.png" width="106" height="40" alt="Syber Trails"></a>
-    <nav aria-label="Primary"><a href="#features">Features</a><a href="#preview">App preview</a><a href="#replay">Ride replay</a><a href="support.html">Support</a></nav>
+    <nav aria-label="Primary"><a href="#features">Features</a><a href="#demos">App demos</a><a href="#replay">Ride replay</a><a href="support.html">Support</a></nav>
     <a class="button small" href="#download">Get the app <span aria-hidden="true">↗</span></a>
   </div>
 </header>
@@ -30,7 +30,7 @@
       <p class="kicker"><span class="status-dot"></span> Mountain biking &amp; hiking</p>
       <h1>Every trail<br>tells a <em>story.</em></h1>
       <p class="intro">Find your next adventure. Record every climb and turn. Bring your favorite rides and hikes together in one place.</p>
-      <div class="actions"><a class="button" href="#download">Get Syber Trails <span aria-hidden="true">↗</span></a><a class="button secondary" href="#replay">Try a ride replay</a></div>
+      <div class="actions"><a class="button" href="#download">Get Syber Trails <span aria-hidden="true">↗</span></a><a class="button secondary" href="#demos">Watch app demos <span aria-hidden="true">▶</span></a></div>
       <p class="hero-foot">Built for iPhone and Android · Beta testing</p>
     </div>
     <div class="hero-credit">Illustrative trail scene</div>
@@ -52,19 +52,40 @@
       <article><span class="feature-icon" aria-hidden="true">✳</span><h3>Connect with friends</h3><p>Share adventures and make plans with approved riders and hikers, with privacy controls.</p></article>
     </div>
   </section>
-  <section class="preview" id="preview">
-    <div class="shell preview-grid">
-      <div class="preview-copy">
-        <p class="kicker">Made for the trail</p>
-        <h2>Leave the pavement.<br>Keep the memories.</h2>
-        <p>Plan a route before you leave. Start a recording when you reach the trail. When you get back, see where you went and keep the adventure in your personal history.</p>
-        <p class="muted">Actual Android beta previews. Visuals and features may change as testing continues; availability differs by platform.</p>
-        <a class="text-link" href="support.html">Explore help and support <span aria-hidden="true">→</span></a>
+  <section class="demo-gallery" id="demos" aria-labelledby="demos-title">
+    <div class="shell">
+      <div class="section-head"><p class="kicker">Real app demonstrations</p><h2 id="demos-title">See your whole adventure unfold.</h2><p>Play actual Android emulator recordings from Syber Trails, from a group ride recap to an immersive terrain replay.</p></div>
+      <div class="demo-grid">
+      <article class="demo-card">
+        <div class="demo-phone"><video controls playsinline preload="none" muted poster="demo-group-replay.webp" width="540" height="1200" aria-label="Play together — silent Android emulator demonstration"><source src="demo-group-replay.mp4" type="video/mp4"> <a href="demo-group-replay.mp4">Open this silent demonstration video</a>.</video></div>
+        <div class="demo-copy"><h3>Play together</h3><p>Follow four riders through the same Desert Classic group outing. Watch their positions move across the recorded route.</p><span class="demo-duration">26-second demonstration · Silent</span></div>
+      </article>
+      <article class="demo-card">
+        <div class="demo-phone"><video controls playsinline preload="none" muted poster="demo-rider-view.webp" width="540" height="1200" aria-label="3D mountain bike replay — silent Android emulator demonstration"><source src="demo-rider-view.mp4" type="video/mp4"> <a href="demo-rider-view.mp4">Open this silent demonstration video</a>.</video></div>
+        <div class="demo-copy"><h3>3D mountain bike replay</h3><p>Follow animated cyclists along the terrain. The route color shows the changing elevation as the replay advances.</p><span class="demo-duration">26-second demonstration · Silent</span></div>
+      </article>
+      <article class="demo-card">
+        <div class="demo-phone"><video controls playsinline preload="none" muted poster="demo-hiker-view.webp" width="540" height="1200" aria-label="3D hiking replay — silent Android emulator demonstration"><source src="demo-hiker-view.mp4" type="video/mp4"> <a href="demo-hiker-view.mp4">Open this silent demonstration video</a>.</video></div>
+        <div class="demo-copy"><h3>3D hiking replay</h3><p>See how the same replay experience works for hikers, with animated walkers on the trail and a map overview.</p><span class="demo-duration">26-second demonstration · Silent</span></div>
+      </article>
+      <article class="demo-card">
+        <div class="demo-phone"><video controls playsinline preload="none" muted poster="demo-live-group.webp" width="540" height="1200" aria-label="Live group ride — silent Android emulator demonstration"><source src="demo-live-group.mp4" type="video/mp4"> <a href="demo-live-group.mp4">Open this silent demonstration video</a>.</video></div>
+        <div class="demo-copy"><h3>Live group ride</h3><p>See nearby demo riders on the recording map, alongside distance, elapsed time and the growing GPS track. Actual sharing requires consent, location access and connectivity.</p><span class="demo-duration">26-second demonstration · Silent</span></div>
+      </article>
       </div>
-      <div class="screens">
-        <figure class="phone"><div class="phone-image"><img src="assets/route-planning.png" alt="Syber Trails Android beta route planning screen, showing trail names, map and route controls" loading="lazy" width="1350" height="2400"></div><figcaption>Plan a route</figcaption></figure>
-        <figure class="phone"><div class="phone-image"><img src="assets/recording.png" alt="Syber Trails Android beta recording screen, showing map and Start ride control" loading="lazy" width="1350" height="2400"></div><figcaption>Record a ride</figcaption></figure>
+      <p class="gallery-note">Recorded on an Android emulator with fictional riders and hikers and demonstration activity data. The footage is not live tracking or a released v0.40.31 build. App appearance and availability vary across platforms and beta versions. Map imagery and attribution are retained as displayed in the app.</p>
+    </div>
+  </section>
+  <section class="preview" id="preview" aria-labelledby="screens-title">
+    <div class="shell screenshot-gallery">
+      <div class="section-head"><p class="kicker">A closer look</p><h2 id="screens-title">Plan. Record. Relive.</h2><p>Explore the actual Android beta screens used to plan routes, follow sample outings and find past activities.</p></div>
+      <div class="screen-grid">
+        <figure class="demo-screen"><div class="demo-screen-frame"><img src="demo-home.webp" alt="Android beta Home showing the latest sample ride and weekly progress" width="720" height="1600" loading="lazy"></div><figcaption>Personal activity history</figcaption></figure>
+        <figure class="demo-screen"><div class="demo-screen-frame"><img src="demo-explore.webp" alt="Android beta Explore showing a satellite map of nearby named trails and route planning controls" width="720" height="1600" loading="lazy"></div><figcaption>Explore and plan</figcaption></figure>
+        <figure class="demo-screen"><div class="demo-screen-frame"><img src="demo-group-recap.webp" alt="Android beta group activity recap showing four fictional riders and a route on a tilted satellite map" width="720" height="1600" loading="lazy"></div><figcaption>Group ride recap</figcaption></figure>
+        <figure class="demo-screen"><div class="demo-screen-frame"><img src="demo-activity-map.webp" alt="Android beta activity overview showing several sample rides and hikes near a public trail network" width="720" height="1600" loading="lazy"></div><figcaption>Rides and hikes map</figcaption></figure>
       </div>
+      <p class="gallery-note">Android emulator captures using fictional demo data. iPhone previews will be added when genuine iOS captures are available.</p>
     </div>
   </section>
   <section class="replay-section" id="replay" aria-labelledby="replay-title">
