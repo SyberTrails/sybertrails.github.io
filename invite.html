@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082922">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="styles.css">
+<title>You're invited | Syber Trails</title>
+</head>
+<body>
+<header class="site-header"><div class="shell nav"><a class="brand" href="./"><img src="assets/icon.png" width="42" height="42" alt=""><img class="wordmark" src="assets/wordmark.png" width="106" height="40" alt="Syber Trails"></a><a class="button small" href="support.html">Help</a></div></header>
+<main class="shell invitation-page">
+<div class="section-head"><p class="kicker">Syber Trails community</p><h1>You're invited.</h1><p>Join the mountain biking and hiking community, or find the friend who invited you if you already have the app.</p></div>
+<section id="code-panel" class="download-card" hidden>
+<h2>Your personal invitation</h2>
+<p>Already installed? Open your link directly in Syber Trails. New here? Copy the code before installing, then return to this page or paste it in Create account.</p>
+<p class="invitation-code" id="code" aria-label="Invitation code"></p>
+<div class="invitation-actions"><a class="button" id="open">Open in Syber Trails</a><button type="button" class="button secondary" id="copy">Copy invitation code</button></div>
+<p id="copied" role="status" aria-live="polite" class="install-hint"></p>
+</section>
+<section id="no-code" class="invite-explainer" hidden><h2>Invitation code missing</h2><p>Ask your inviter to resend the original invitation link. You can still follow the installation steps below.</p></section>
+<noscript><p>Enable JavaScript to copy the invitation code, or copy it directly from the end of your original link.</p></noscript>
+<h2 class="invitation-heading">Install the app</h2>
+<div class="download-grid">
+<article class="download-card"><span class="platform-label">iPhone · TestFlight</span><h3>iPhone</h3><ol class="install-steps"><li><a href="https://apps.apple.com/us/app/testflight/id899247664" rel="noreferrer">Install TestFlight</a>.</li><li><a href="https://testflight.apple.com/join/94DAagR4" rel="noreferrer">Accept the beta invitation</a> and install Syber Trails if a compatible build is available.</li><li>Return here and open your invitation in the app.</li></ol><a class="button" href="https://testflight.apple.com/join/94DAagR4" rel="noreferrer">Open TestFlight</a></article>
+<article class="download-card"><span class="platform-label">Android · Google Play closed beta</span><h3>Android</h3><ol class="install-steps"><li>The administrator must invite your Google Play email to the private testers group. <a href="mailto:support@sybertrails.com?subject=Android%20beta%20access">Request access</a> if needed.</li><li>Accept the group invitation with the same Google account, then <a href="https://play.google.com/apps/testing/com.avadutala.sybertrails" rel="noreferrer">opt in to the beta</a>.</li><li>Install Syber Trails and return here to open your invitation in the app.</li></ol><a class="button" href="https://play.google.com/store/apps/details?id=com.avadutala.sybertrails" rel="noreferrer">Open Google Play</a><p class="install-hint">Closed testing in the US and Canada.</p></article>
+</div>
+<aside class="invite-explainer"><h3>Account approval</h3><p>A valid personal invitation issued by the administrator approves your new community account automatically. A personal invitation from another member sends your account request, with the inviter's name, to the administrator for approval. Store eligibility is separate.</p><p>The code stays in the page's URL fragment and is not sent to Apple or Google. This page does not validate or redeem codes; the app and its service do that.</p></aside>
+</main>
+<footer class="site-footer"><div class="shell footer-content"><a href="./">Syber Trails</a><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></footer>
+<script>
+"use strict";
+const letters="0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+let raw="";
+try{raw=decodeURIComponent(location.hash.slice(1))}catch{}
+const code=raw.toUpperCase().replace(/[^0-9A-Z]/g,"").replace(/O/g,"0").replace(/[IL]/g,"1");
+if(code.length===16 && [...code].every(letter=>letters.includes(letter))){
+  const display=code.match(/.{4}/g).join("-");
+  const el=document.getElementById("code");
+  el.textContent=display;
+  document.getElementById("code-panel").hidden=false;
+  document.getElementById("open").href="sybertrails://join/"+display;
+  document.getElementById("copy").addEventListener("click",async()=>{
+    const note=document.getElementById("copied");
+    try{await navigator.clipboard.writeText(display);note.textContent="Invitation code copied."}
+    catch{const range=document.createRange();range.selectNodeContents(el);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);note.textContent="Press and hold the selected code to copy it."}
+  });
+}else{document.getElementById("no-code").hidden=false}
+</script>
+</body>
+</html>
