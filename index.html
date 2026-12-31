@@ -1,121 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#082922">
-<meta name="description" content="Syber Trails is an independent mountain biking and hiking app for planning, recording and revisiting outdoor adventures.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Syber Trails — Every trail tells a story.">
-<meta property="og:description" content="Plan the route. Record the adventure. Relive the trail.">
-<meta property="og:url" content="https://www.sybertrails.com/">
-<link rel="canonical" href="https://www.sybertrails.com/">
-<link rel="icon" href="assets/icon.png" type="image/png">
-<link rel="stylesheet" href="styles.css">
-<script src="replay.js" defer></script>
-<title>Syber Trails — Every trail tells a story.</title>
-</head>
-<body>
+<meta name="description" content="Plan, record, share and relive mountain biking and hiking adventures.">
+<meta property="og:type" content="website"><meta property="og:title" content="Syber Trails — Every trail tells a story."><meta property="og:url" content="https://www.sybertrails.com/">
+<link rel="canonical" href="https://www.sybertrails.com/"><link rel="icon" href="assets/icon.png" type="image/png"><link rel="stylesheet" href="styles.css">
+
+<title>Syber Trails — Every trail tells a story.</title></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="shell nav home-nav">
+  <div class="shell multi-nav">
     <a class="brand" href="./" aria-label="Syber Trails home"><img src="assets/icon.png" alt="" width="42" height="42"><img class="wordmark" src="assets/wordmark.png" width="106" height="40" alt="Syber Trails"></a>
-    <nav aria-label="Primary"><a href="#features">Features</a><a href="#demos">App demos</a><a href="#replay">Ride replay</a><a href="support.html">Support</a></nav>
-    <a class="button small" href="#download">Get the app <span aria-hidden="true">↗</span></a>
+    <nav class="desktop-nav" aria-label="Primary navigation"><a href="./" aria-current="page">Home</a><a href="features.html">Features</a><a href="demos.html">App demos</a><a href="replay.html">Ride replay</a><a href="support.html">Support</a></nav>
+    <a class="button small header-cta" href="download.html">Get the app</a>
+    <details class="mobile-menu"><summary aria-label="Open navigation menu"><span aria-hidden="true">☰</span> Menu</summary><nav aria-label="Mobile navigation"><a href="./" aria-current="page">Home</a><a href="features.html">Features</a><a href="demos.html">App demos</a><a href="replay.html">Ride replay</a><a href="support.html">Support</a><a href="download.html">Get the app</a></nav></details>
   </div>
 </header>
 <main id="main">
   <section class="hero">
+    <img class="hero-mobile-image" src="assets/trail-hero.webp" width="1672" height="941" alt="Illustrative mountain biking trail in desert landscape" fetchpriority="high">
     <div class="shell hero-inner">
       <p class="kicker"><span class="status-dot"></span> Mountain biking &amp; hiking</p>
       <h1>Every trail<br>tells a <em>story.</em></h1>
       <p class="intro">Find your next adventure. Record every climb and turn. Bring your favorite rides and hikes together in one place.</p>
-      <div class="actions"><a class="button" href="#download">Get Syber Trails <span aria-hidden="true">↗</span></a><a class="button secondary" href="#demos">Watch app demos <span aria-hidden="true">▶</span></a></div>
+      <div class="actions"><a class="button" href="download.html">Get Syber Trails <span aria-hidden="true">↗</span></a><a class="button secondary" href="demos.html">Watch app demos <span aria-hidden="true">▶</span></a></div>
       <p class="hero-foot">Built for iPhone and Android · Beta testing</p>
     </div>
     <div class="hero-credit">Illustrative trail scene</div>
   </section>
-  <section class="shell downloads" id="download" aria-labelledby="download-title">
-    <div class="section-head"><p class="kicker">Start exploring</p><h2 id="download-title">Take Syber Trails with you.</h2><p>Choose your phone to join the beta. These are test releases, not a public production launch.</p></div>
-    <div class="download-grid">
-      <article class="download-card"><span class="platform-label">iPhone · TestFlight</span><h3>Install on iPhone</h3><ol class="install-steps"><li><a href="https://apps.apple.com/us/app/testflight/id899247664" rel="noopener noreferrer">Install Apple TestFlight</a>.</li><li><a href="https://testflight.apple.com/join/94DAagR4" rel="noopener noreferrer">Accept the Syber Trails beta invitation</a> and install the available build.</li><li>Return to the invitation shared by your friend or administrator. Open it in Syber Trails or paste its code when creating your account.</li></ol><a class="button" href="https://testflight.apple.com/join/94DAagR4" rel="noopener noreferrer">Open in TestFlight <span aria-hidden="true">↗</span></a><p class="install-hint">TestFlight availability and device compatibility apply.</p></article>
-      <article class="download-card"><span class="platform-label">Android · Google Play closed beta</span><h3>Install on Android</h3><ol class="install-steps"><li>Ask the administrator to invite your Google Play account email to the private testers group. <a href="mailto:support@sybertrails.com?subject=Android%20beta%20access">Request Android beta access</a>.</li><li>Accept the group invitation using that same Google account, then <a href="https://play.google.com/apps/testing/com.avadutala.sybertrails" rel="noopener noreferrer">opt in to the beta</a>.</li><li>Install Syber Trails, then return to your personal invitation and open it in the app or paste its code when creating your account.</li></ol><a class="button" href="https://play.google.com/store/apps/details?id=com.avadutala.sybertrails" rel="noopener noreferrer">Open in Google Play <span aria-hidden="true">↗</span></a><p class="install-hint">Closed test: US and Canada. Already invited? <a href="https://groups.google.com/g/syber-trails-testers" rel="noopener noreferrer">View your group</a>.</p></article>
-    </div>
-    <aside class="invite-explainer"><h3>One invitation, two steps</h3><p>Installing the app and joining the community are separate. A valid personal invitation from the administrator approves your new Syber Trails account automatically. If another rider or hiker invites you, your account request goes to the administrator with the inviter's name and waits for approval. An existing member can open the invitation to find the person who shared it.</p><p>Have an invitation? Keep that original link or code handy while installing. An Android group invitation is still required during closed testing. <a href="support.html">Get installation help</a>.</p></aside>
-  </section>
-  <section class="features shell" id="features">
-    <div class="section-head"><p class="kicker">From the first mile to the last</p><h2>Adventure, on your terms.</h2><p>Tools for before, during and after your time outside.</p></div>
-    <div class="feature-grid">
-      <article><span class="feature-icon" aria-hidden="true">↝</span><h3>Plan your route</h3><p>Explore trail networks, build routes and prepare for your next ride or hike.</p></article>
-      <article><span class="feature-icon" aria-hidden="true">◉</span><h3>Record the adventure</h3><p>Track GPS, time, distance and elevation. Save your activity to your own library.</p></article>
-      <article><span class="feature-icon" aria-hidden="true">⤾</span><h3>Relive the trail</h3><p>Review maps, activity history and progress, one adventure at a time.</p></article>
-      <article><span class="feature-icon" aria-hidden="true">✳</span><h3>Connect with friends</h3><p>Share adventures and make plans with approved riders and hikers, with privacy controls.</p></article>
-    </div>
-  </section>
-  <section class="demo-gallery" id="demos" aria-labelledby="demos-title">
-    <div class="shell">
-      <div class="section-head"><p class="kicker">Real app demonstrations</p><h2 id="demos-title">See your whole adventure unfold.</h2><p>Play actual Android emulator recordings from Syber Trails, from a group ride recap to an immersive terrain replay.</p></div>
-      <div class="demo-grid">
-      <article class="demo-card">
-        <div class="demo-phone"><video controls playsinline preload="none" muted poster="demo-group-replay.webp" width="540" height="1200" aria-label="Play together — silent Android emulator demonstration"><source src="demo-group-replay.mp4" type="video/mp4"> <a href="demo-group-replay.mp4">Open this silent demonstration video</a>.</video></div>
-        <div class="demo-copy"><h3>Play together</h3><p>Follow four riders through the same Desert Classic group outing. Watch their positions move across the recorded route.</p><span class="demo-duration">26-second demonstration · Silent</span></div>
-      </article>
-      <article class="demo-card">
-        <div class="demo-phone"><video controls playsinline preload="none" muted poster="demo-rider-view.webp" width="540" height="1200" aria-label="3D mountain bike replay — silent Android emulator demonstration"><source src="demo-rider-view.mp4" type="video/mp4"> <a href="demo-rider-view.mp4">Open this silent demonstration video</a>.</video></div>
-        <div class="demo-copy"><h3>3D mountain bike replay</h3><p>Follow animated cyclists along the terrain. The route color shows the changing elevation as the replay advances.</p><span class="demo-duration">26-second demonstration · Silent</span></div>
-      </article>
-      <article class="demo-card">
-        <div class="demo-phone"><video controls playsinline preload="none" muted poster="demo-hiker-view.webp" width="540" height="1200" aria-label="3D hiking replay — silent Android emulator demonstration"><source src="demo-hiker-view.mp4" type="video/mp4"> <a href="demo-hiker-view.mp4">Open this silent demonstration video</a>.</video></div>
-        <div class="demo-copy"><h3>3D hiking replay</h3><p>See how the same replay experience works for hikers, with animated walkers on the trail and a map overview.</p><span class="demo-duration">26-second demonstration · Silent</span></div>
-      </article>
-      <article class="demo-card">
-        <div class="demo-phone"><video controls playsinline preload="none" muted poster="demo-live-group.webp" width="540" height="1200" aria-label="Live group ride — silent Android emulator demonstration"><source src="demo-live-group.mp4" type="video/mp4"> <a href="demo-live-group.mp4">Open this silent demonstration video</a>.</video></div>
-        <div class="demo-copy"><h3>Live group ride</h3><p>See nearby demo riders on the recording map, alongside distance, elapsed time and the growing GPS track. Actual sharing requires consent, location access and connectivity.</p><span class="demo-duration">26-second demonstration · Silent</span></div>
-      </article>
-      </div>
-      <p class="gallery-note">Recorded on an Android emulator with fictional riders and hikers and demonstration activity data. The footage is not live tracking or a released v0.40.31 build. App appearance and availability vary across platforms and beta versions. Map imagery and attribution are retained as displayed in the app.</p>
-    </div>
-  </section>
-  <section class="preview" id="preview" aria-labelledby="screens-title">
-    <div class="shell screenshot-gallery">
-      <div class="section-head"><p class="kicker">A closer look</p><h2 id="screens-title">Plan. Record. Relive.</h2><p>Explore the actual Android beta screens used to plan routes, follow sample outings and find past activities.</p></div>
-      <div class="screen-grid">
-        <figure class="demo-screen"><div class="demo-screen-frame"><img src="demo-home.webp" alt="Android beta Home showing the latest sample ride and weekly progress" width="720" height="1600" loading="lazy"></div><figcaption>Personal activity history</figcaption></figure>
-        <figure class="demo-screen"><div class="demo-screen-frame"><img src="demo-explore.webp" alt="Android beta Explore showing a satellite map of nearby named trails and route planning controls" width="720" height="1600" loading="lazy"></div><figcaption>Explore and plan</figcaption></figure>
-        <figure class="demo-screen"><div class="demo-screen-frame"><img src="demo-group-recap.webp" alt="Android beta group activity recap showing four fictional riders and a route on a tilted satellite map" width="720" height="1600" loading="lazy"></div><figcaption>Group ride recap</figcaption></figure>
-        <figure class="demo-screen"><div class="demo-screen-frame"><img src="demo-activity-map.webp" alt="Android beta activity overview showing several sample rides and hikes near a public trail network" width="720" height="1600" loading="lazy"></div><figcaption>Rides and hikes map</figcaption></figure>
-      </div>
-      <p class="gallery-note">Android emulator captures using fictional demo data. iPhone previews will be added when genuine iOS captures are available.</p>
-    </div>
-  </section>
-  <section class="replay-section" id="replay" aria-labelledby="replay-title">
-    <div class="shell replay-layout">
-      <div class="replay-copy"><p class="kicker">See the trail come alive</p><h2 id="replay-title">Your ride, in motion.</h2><p>Relive a route and follow its elevation changes. Compare your progress with a companion on the same outing.</p><p class="muted">This interactive website illustration uses the app's bundled demonstration trail geometry, not an actual recorded ride or an app screen. Rider timing is illustrative.</p><div class="ride-modes"><button type="button" id="bike-mode" aria-pressed="true">Mountain bike</button><button type="button" id="hike-mode" aria-pressed="false">Hike</button></div></div>
-      <div class="replay-card">
-        <div class="replay-top"><div><span class="platform-label">Interactive sample replay</span><h3 id="route-name">Desert Classic Trail</h3></div><span class="sample-pill">Sample</span></div>
-        <canvas id="route-canvas" width="880" height="460" role="img" aria-label="Illustrative trail route with two moving participants."></canvas>
-        <div class="route-metrics"><div><span>Distance along sample</span><strong id="distance-value">0.00 mi</strong></div><div><span>Elevation</span><strong id="elevation-value">— ft</strong></div><div><span>Progress</span><strong id="progress-value">0%</strong></div></div>
-        <canvas id="elevation-canvas" width="880" height="130" role="img" aria-label="Elevation profile for the demonstration trail."></canvas>
-        <div class="replay-controls"><button type="button" id="replay-toggle" class="button small" aria-label="Play sample replay">Play replay</button><label class="replay-scrub"><span>Replay progress</span><input type="range" id="replay-progress" min="0" max="1000" value="0" aria-label="Replay progress"></label><button type="button" id="replay-reset" class="button secondary small">Reset</button></div>
-        <p class="map-credit">Trail geometry © OpenStreetMap contributors, ODbL 1.0 · Elevation: Terrain Tiles (Mapzen, AWS Open Data). <a href="https://www.openstreetmap.org/copyright">Attribution</a></p><noscript><p>Enable JavaScript to play the sample replay.</p></noscript>
-      </div>
-    </div>
-  </section>
-  <section class="shell feature-stories" aria-labelledby="stories-title"><div class="section-head"><p class="kicker">Together on the trail</p><h2 id="stories-title">More than a map.</h2></div>
-    <div class="story-grid">
-      <article class="story"><div class="feature-motion trail-motion" aria-hidden="true"><span class="trail-line"></span><span class="trail-pulse trail-pulse-a"></span><span class="trail-pulse trail-pulse-b"></span><span class="motion-label">Nearby friends</span></div><h3>Ride together</h3><p>Share your live location with people you choose while recording, when connectivity and location permissions allow.</p></article>
-      <article class="story"><div class="feature-motion voice-motion" aria-hidden="true"><div class="voice-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="motion-label">Voice trail cues</span></div><h3>Listen to the trail</h3><p>Configure spoken guidance and nearby trail cues on supported builds. Keep your attention on the terrain.</p></article>
-      <article class="story"><div class="feature-motion privacy-motion" aria-hidden="true"><div class="privacy-ring"><span>✓</span></div><span class="motion-label">Your selected audience</span></div><h3>Share on your terms</h3><p>Keep activities private or share with the audience you select. Availability varies by platform and beta build.</p></article>
-    </div>
-  </section>
+<section class="shell home-overview" aria-labelledby="discover-title">
+  <div class="section-head"><p class="kicker">Explore the app</p><h2 id="discover-title">Make every mile count.</h2></div>
+  <div class="home-grid">
+    <a class="home-card" id="features" href="features.html"><img src="demo-explore.webp" alt="Trail exploration in the Android demo" loading="lazy" width="540" height="1200"><div><h3>Discover &amp; plan</h3><p>Explore trails, plan activities and share the adventure.</p><span>Explore features →</span></div></a>
+    <a class="home-card" id="demos" href="demos.html"><img src="demo-group-recap.webp" alt="Group outing recap in the Android demo" loading="lazy" width="540" height="1200"><div><h3>See the app in action</h3><p>Watch real emulator videos and browse app screenshots.</p><span>Watch demos →</span></div></a>
+    <a class="home-card" id="replay" href="replay.html"><img src="demo-rider-view.webp" alt="Android 3D rider replay demo" loading="lazy" width="540" height="1200"><div><h3>Relive your trail</h3><p>Try an interactive sample ride or hike.</p><span>Try the replay →</span></div></a>
+  </div>
+</section>
+<section class="shell home-install" id="download" aria-labelledby="home-download"><div><p class="kicker">Private beta</p><h2 id="home-download">Ready for your next adventure?</h2><p>Follow the installation and invitation steps for your device.</p></div><div class="actions"><a class="button" href="download.html#iphone">iPhone · TestFlight</a><a class="button secondary" href="download.html#android">Android · Google Play</a></div></section>
   <section class="shell privacy-section">
     <div><p class="kicker">Your trail. Your choice.</p><h2>Ride with confidence in your privacy.</h2><p>Choose whether and with whom to publish activities. Review your privacy settings before sharing routes or location data.</p></div>
     <a class="button secondary" href="privacy.html">Privacy information <span aria-hidden="true">→</span></a>
   </section>
-  <section class="shell beta" id="beta">
-    <div class="beta-panel"><div><p class="kicker">Testing now</p><h2>Help shape what's next.</h2><p>Syber Trails for iPhone and Android is currently in beta. Install an available test build and help us make it better.</p><div class="platforms"><span>iPhone · TestFlight</span><span>Android · Google Play testing</span></div></div><a class="button" href="#download">Choose your platform <span aria-hidden="true">↗</span></a></div>
-  </section>
 </main>
-<footer class="site-footer"><div class="shell footer-content"><a class="brand" href="./" aria-label="Syber Trails home"><img src="assets/icon.png" alt="" width="46" height="46"><img class="wordmark" src="assets/wordmark.png" alt="Syber Trails" width="106" height="40"></a><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:feedback@sybertrails.com">Feedback</a></nav><p>© 2026 Syber Trails. Independent outdoor activity app.</p></div></footer>
-</body>
-</html>
+<footer class="site-footer"><div class="shell footer-content"><a class="brand" href="./" aria-label="Syber Trails home"><img src="assets/icon.png" alt="" width="46" height="46"><img class="wordmark" src="assets/wordmark.png" alt="Syber Trails" width="106" height="40"></a><nav aria-label="Footer"><a href="features.html">Features</a><a href="demos.html">App demos</a><a href="download.html">Get the app</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:feedback@sybertrails.com">Feedback</a></nav><p>© 2026 Syber Trails. Independent outdoor activity app.</p></div></footer>
+</body></html>
