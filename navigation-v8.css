@@ -1,0 +1,19 @@
+/* Shared public header. Override the older document styles that hide nav links. */
+.revamp-header .nav{width:100%;max-width:1440px;margin:auto;gap:14px;padding-inline:max(3vw,env(safe-area-inset-left)) max(3vw,env(safe-area-inset-right))}
+.revamp-header nav.links{gap:clamp(14px,2vw,28px);font-size:14px;white-space:nowrap}
+.revamp-header .menu{position:relative}
+.revamp-header .menu summary{list-style:none;cursor:pointer}
+.revamp-header .menu summary::-webkit-details-marker{display:none}
+.revamp-header .menu[open] nav{
+ position:absolute;right:0;top:calc(100% + 6px);display:grid;gap:2px;
+ width:min(220px,90vw);padding:8px;background:#18291f;color:#edf6ea;
+ border:1px solid #ffffff26;border-radius:15px;box-shadow:0 20px 55px #0008;
+ max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);overflow:auto
+}
+.revamp-header .menu[open] nav a{display:flex;align-items:center;padding:10px 12px;min-height:44px;font-size:15px}
+.revamp-header .menu[open] nav a:hover,.revamp-header .menu[open] nav a:focus-visible{background:#ffffff12;border-radius:8px}
+@media(max-width:900px){
+ .revamp-header .nav{gap:9px}
+ .revamp-header nav.links{display:none}
+ .revamp-header .menu{display:block}
+}
