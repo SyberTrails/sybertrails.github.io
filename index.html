@@ -1,10 +1,181 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101c17"><meta name="description" content="Ride and hike together. Explore trails, stay connected, and relive adventures with friends."><link rel="canonical" href="https://www.sybertrails.com/"><link rel="icon" href="/assets/icon.png" type="image/png"><meta property="og:title" content="Syber Trails — Every trail. Better together."><meta property="og:url" content="https://www.sybertrails.com/"><link rel="stylesheet" href="/site-v7.css"><title>Syber Trails — Every trail. Better together.</title></head><body><a class="skip" href="#top">Skip to content</a><header class="revamp-header"><div class="nav"><a href="/" class="brand" aria-label="Syber Trails home"><img src="/assets/icon.png" alt=""><img src="/assets/wordmark.png" alt="Syber Trails"></a><nav class="links" aria-label="Main navigation"><a href="/">Home</a><a href="/demos.html">App demos</a><a href="/support.html">Contact &amp; support</a></nav><div class="nav-actions"><a class="sign-link" href="https://www.sybertrails.com/signin.html">Sign in</a></div><details class="menu"><summary aria-label="Open menu">☰</summary><nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/demos.html">App demos</a><a href="/support.html">Contact &amp; support</a></nav></details></div></header><main id="top"><section class="hero"><div class="hero-bg"></div><div class="hero-content"><p class="eyebrow">Mountain biking &amp; hiking</p><h1>Every trail.<br>Better together.</h1><p class="lead">Discover new trails. Stay connected. Relive every adventure.</p><div class="actions"><a class="pill" href="#together">Explore the experience</a><a class="pill ghost" href="#install">Get the app</a></div></div><a class="scrollhint" href="#explore">Scroll to explore <span>↓</span></a></section>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101c17"><meta name="description" content="Ride and hike together. Explore trails, stay connected, and relive adventures with friends."><link rel="canonical" href="https://www.sybertrails.com/"><link rel="icon" href="/assets/icon.png" type="image/png"><meta property="og:title" content="Syber Trails — Every trail. Better together."><meta property="og:url" content="https://www.sybertrails.com/"><link rel="stylesheet" href="/site-v7.css"><title>Syber Trails — Every trail. Better together.</title><style>
+#segments,#story{scroll-margin-top:64px}
+#segments{background:#12241e}
+.trails,.compare,.compare div,.cue,.skyhead,.film-top,#cuts,.rankline{display:flex;align-items:center}
+.trails{gap:5px 14px;flex-wrap:wrap;margin-top:22px}
+.trails button,.compare button,#cuts button{padding:11px 0;border:none;background:none;color:#c3d0c8;font-size:14px;font-weight:650}
+.trails button,.compare button{border-bottom:2px solid transparent}
+.trails button[aria-pressed=true],.compare button[aria-pressed=true]{color:var(--green);border-color:currentColor}
+.desert{border-radius:24px;overflow:hidden;background:#11261f;box-shadow:0 20px 65px #0003;outline:1px solid #ffffff1c;min-width:0;font-variant-numeric:tabular-nums}
+.sky{background:linear-gradient(#ffe7b7,#ffba79 49%,#ff9575);color:#233127}
+.skyhead,.compare,.film-top{justify-content:space-between}
+.skyhead{padding:5% 5% 0;align-items:end;gap:6px}
+.skyhead small,.compare small,.film-top{text-transform:uppercase;font-size:11px;font-weight:700;letter-spacing:.09em}
+.skyhead h3{font-size:clamp(23px,3vw,36px);letter-spacing:-.05em;line-height:1.15}
+.skyhead b{font-size:clamp(12px,1.4vw,17px);white-space:nowrap}
+.sky>svg{display:block;width:100%;height:auto;margin-bottom:-1px}
+.result{padding:0 5% 4%}
+.cue{gap:10px;color:var(--green);font-weight:600;font-size:clamp(14px,1.45vw,18px);min-height:3em}
+.cue svg{flex:none}
+.compare{border-bottom:1px solid #ffffff29;margin:6px 0 9px}
+.compare div{gap:18px}
+.compare small{color:#abc1b5}
+.rankline{gap:13px;font-size:15px;line-height:2.1;color:#cfdfd6}
+.rankline b{min-width:36px}
+.rankline span{flex:1}
+.rankline.me{color:var(--green);font-weight:700}
+#story .fine{font-size:14px;color:#b1c6b8}
+#reel .story-bg{background-image:linear-gradient(#0517109c,transparent 28%,#081b15da 71%,#081b15),url('/assets/trail-hero.webp')}
+.film-top,.film-route{position:absolute;left:6%;width:88%;top:7%;font-variant-numeric:tabular-nums;color:white;text-shadow:0 1px 4px #000}
+.film-route{top:17%;height:29%;filter:drop-shadow(0 2px 3px #182718)}
+#reel .story-moment{margin:0 0 18px;max-width:none}
+#reel .story-moment strong{font-size:clamp(24px,3.4vw,48px)}
+#cuts{gap:6px}
+#cuts button{flex:1;background:linear-gradient(to right,var(--green) var(--fill,0%),#ffffff48 var(--fill,0%)) top left/100% 3px no-repeat;white-space:nowrap}
+#cuts button[aria-pressed=true]{color:var(--green)}
+@media(max-width:600px){
+#story #reel{height:345px}
+#reel .story-moment strong{font-size:25px}
+#cuts button,.compare button,.trails button{font-size:13px}
+.skyhead small,.compare small,.film-top{font-size:9px}
+.rankline{font-size:14px;gap:7px}
+.compare div{gap:12px}
+.desert{border-radius:18px}
+}
+@media(max-width:360px){.compare small{letter-spacing:0}.skyhead{align-items:start;flex-direction:column}.trails{gap:8px}}
+@media(min-width:761px){
+#story h2,#segments h2{font-size:clamp(36px,4.25vw,59px)}
+#story .chapter-inner,#segments .chapter-inner{gap:clamp(26px,4vw,60px)}
+#story .chapter-copy p:not(.eyebrow,.fine),#segments .chapter-copy p:not(.eyebrow){font-size:clamp(16px,1.4vw,20px)}
+}
+#segments .chapter-copy,#story .chapter-copy{min-width:0}
+#reel{scroll-margin-top:68px}
+</style></head><body><a class="skip" href="#top">Skip to content</a><header class="revamp-header"><div class="nav"><a href="/" class="brand" aria-label="Syber Trails home"><img src="/assets/icon.png" alt=""><img src="/assets/wordmark.png" alt="Syber Trails"></a><nav class="links" aria-label="Main navigation"><a href="#segments">Segments</a><a href="#story">Films</a><a href="/demos.html">App demos</a><a href="/support.html">Contact &amp; support</a></nav><div class="nav-actions"><a class="sign-link" href="https://www.sybertrails.com/signin.html">Sign in</a></div><details class="menu"><summary aria-label="Open menu">☰</summary><nav aria-label="Mobile navigation"><a href="#segments">Segments</a><a href="#story">Films</a><a href="/demos.html">App demos</a><a href="/support.html">Contact &amp; support</a></nav></details></div></header><main id="top"><section class="hero"><div class="hero-bg"></div><div class="hero-content"><p class="eyebrow">Mountain biking &amp; hiking</p><h1>Every trail.<br>Better together.</h1><p class="lead">Discover trails, chase personal bests and turn your adventures into films.</p><div class="actions"><a class="pill" href="#segments">Preview segments</a><a class="pill ghost" href="#install">Get the app</a></div></div><a class="scrollhint" href="#explore">Scroll to explore <span>↓</span></a></section>
 <div class="motion-controls"><button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false">Pause animations</button></div>
 <section class="chapter light" id="explore" data-type="explore"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">Explore</p><h2>Find your next adventure.</h2><p>Discover new trails, plan a route and invite your crew before you set off.</p></div><div class="scene"><canvas data-scene="explore" role="img" aria-label="Illustration of a route gradually being drawn over a topographic map"></canvas><div class="scene-label"><i class="dot"></i> Trail discovery</div><div class="scene-caption"><span>Trailhead → summit</span></div></div></div></section>
 <section class="chapter" id="together" data-type="group"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">Ride and hike together</p><h2>Your crew.<br>In sight.</h2><p>Stay connected with friends who choose to share their live locations, even when the trail spreads you out.</p></div><div class="scene"><canvas data-scene="group" role="img" aria-label="Animated illustrative map with multiple riders moving along a trail"></canvas><div class="scene-label"><i class="dot"></i> Group location illustration</div><div class="scene-caption"><span>Shared with your crew</span></div></div></div></section>
 <section class="chapter" id="communicate" data-type="voice"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">Stay connected</p><h2>Stay connected.<br>Keep exploring.</h2><p>Send messages to your group. With spoken incoming text enabled, hear updates while you focus on the trail.</p></div><div class="scene voice-scene"><div class="voice-orbit" aria-hidden="true"><div class="voice-orbit-inner"></div></div><div class="scene-label"><i class="dot"></i> Spoken group update</div><div class="message"><small>Maya · Group ride</small><p>“I'll wait for you at the next junction.”</p><div class="spoken">Incoming text read aloud</div></div><div class="scene-caption"><span>Opt-in playback</span></div></div></div></section>
+<section class="chapter" id="segments" aria-labelledby="seg-title">
+<div class="chapter-inner"><div class="chapter-copy">
+<p class="eyebrow">Beta preview · Trail segments</p>
+<h2 id="seg-title">Your climb.<br>Your best.</h2>
+<p>Hear your previous best as you approach a segment. See how today’s effort compares with earlier rides, or opt in to see where you stand worldwide.</p>
+<div class="trails" role="group" aria-label="Choose a sample trail system"><button aria-pressed="true">Hawes</button><button aria-pressed="false">San Tan</button><button aria-pressed="false">South Mountain</button></div>
+</div>
+<div class="desert">
+<div class="sky">
+<div class="skyhead"><div><small>Sample segment</small><h3>Coyote Kick</h3></div><b id="seg-distance">0.84 mi · ↑ 142 ft</b></div>
+<svg viewBox="0 0 600 214" width="600" height="214" role="img" aria-label="Illustrated elevation profile with a moving rider marker">
+<defs>
+<linearGradient id="rock" x2="0" y2="1"><stop stop-color="#376154"/><stop offset="1" stop-color="#11261f"/></linearGradient>
+<path id="cactus" d="M0 0V-66M0-23Q-17-23-17-35V-48M0-37Q14-37 14-47V-55" fill="none" stroke="#254139" stroke-width="7" stroke-linecap="round"/>
+</defs>
+<circle cx="446" cy="78" r="58" fill="#fff1b9"/>
+<path fill="#d88b60" d="M0 100L80 70 102 78 168 47 185 48 207 69 232 73 270 100 336 93 364 74 395 65 425 85 475 65 530 76 600 41V214H0Z"/>
+<path fill="#a65f46" d="M0 144L64 127 119 87 145 80 159 83 173 53 194 52 201 79 218 84 248 112 290 125 396 97 432 80 447 74 472 75 482 56 501 55 512 79 565 106 600 87V214H0Z"/>
+<path fill="#694c3e" d="M0 110L35 124 71 125 109 141 203 124 217 116 260 103 296 99 345 64 365 63 378 100 424 121 524 108 600 99V214H0Z"/>
+<use href="#cactus" transform="translate(68 176) scale(1.3)"/><use href="#cactus" transform="translate(102 174) scale(.64)"/><use href="#cactus" transform="translate(548 150) scale(.85)"/>
+<path id="slope" fill="url(#rock)"/>
+<path id="profile" fill="none" stroke="#fff9dc" stroke-width="3" stroke-dasharray="5 5"/>
+<path id="effort" fill="none" stroke="#c4f76d" stroke-width="5" stroke-linecap="round" pathLength="1"/>
+<g id="pace"><circle r="18" fill="#c4f76d" opacity=".32"/><circle r="9" stroke="#10271e" stroke-width="4" fill="#cff980"/></g>
+</svg></div>
+<div class="result"><div class="cue"><svg width="21" height="21" viewBox="0 0 22 22" aria-hidden="true"><path d="M2 9v4m4-8v12M10 2v18m4-14v10m4-8v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><span id="cue-text"></span></div>
+<div class="compare"><div role="group" aria-label="Sample comparison"><button aria-pressed="true">My rides</button><button aria-pressed="false">Worldwide</button></div><small>Sample results</small></div>
+<div id="positions"></div></div>
+</div></div></section>
 <section class="chapter" id="replay" data-type="replay"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">Relive every adventure</p><h2>Every adventure.<br>One shared story.</h2><p>Replay shared rides in 2D and 3D. Follow the routes and shared replay data of your group, with 2D and 3D views on supported app builds.</p></div><div class="scene"><canvas data-scene="replay" role="img" aria-label="Illustrative animated elevated terrain with synchronized riders"></canvas><div class="scene-label"><i class="dot"></i> Illustrated Rider View</div><div class="scene-caption"><span>Sample terrain &amp; riders</span><span data-replay-time>00:00</span></div></div></div></section>
-<section class="chapter" id="story" data-type="story"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">How it unfolded</p><h2>Remember the day.<br>Not just the distance.</h2><p>Revisit a completed group ride or hike as a shared story: each person's route and performance, highlights, side-by-side comparisons, and photos your crew adds.</p></div><div class="scene story-scene" role="img" aria-label="Illustrative shared trail story progressing from meetup through the climb, finish and shared memories"><div class="story-bg"></div><div class="story-content"><div class="story-moment"><span data-story-kicker>07:15 · Trailhead</span><strong data-story-title>It started together.</strong><p data-story-description>Meet the crew before the adventure.</p></div><div class="story-timeline"><div class="story-track"><i></i></div><div class="story-steps" aria-hidden="true"><span>Meet up</span><span>Climb</span><span>Finish</span><span>Memories</span></div></div><div class="story-detail">Highlights · Comparisons · Shared photos</div></div></div></div></section>
+<section class="chapter" id="story"><div class="chapter-inner"><div class="chapter-copy">
+<p class="eyebrow">Beta preview · Adventure films</p><h2>Your ride.<br>Your film.</h2>
+<p>Turn a solo ride into a highlight reel with your fastest stretch and personal records. Rode together? Anyone in the adventure can make a film on their phone from what the group shared.</p>
+<p class="fine">Sharing a group film requires permission. Films with plan album photos stay on your phone.</p>
+</div><div class="scene story-scene" id="reel" aria-label="Illustrated adventure film preview">
+<div class="story-bg"></div><div class="film-top"><span>▶ &nbsp; Sample film</span><span id="counter">00:00 / 00:16</span></div>
+<svg class="film-route" viewBox="0 0 480 140" aria-hidden="true"><path id="trace" pathLength="1" d="M25 114Q68 94 124 97T152 80Q128 64 198 66T244 48Q222 25 282 41T360 51Q427 36 392 29T455 12" stroke="#c4f76d" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
+<div class="story-content"><div class="story-moment"><span id="stamp">07:15 · Hawes</span><strong id="scene-title">Three friends. One trail.</strong><p id="subtitle">The morning starts at the trailhead.</p></div>
+<div id="cuts" role="group" aria-label="Choose a film scene"><button>Meet up</button><button>Climb</button><button>Best time</button><button>Finish</button></div></div>
+</div></div></section>
 <section class="chapter light" id="progress" data-type="progress"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">Track your progress</p><h2>Every climb<br>counts.</h2><p>Keep your rides and hikes in one place. Revisit routes, understand your effort and see how far you've come.</p></div><div class="scene metrics"><p class="metric-top">Illustrative monthly distance</p><div class="metric"><big data-distance>0</big> <small>mi</small></div><div class="metric-chart" aria-label="Illustrative progress chart"></div><div class="metric-row"><span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span></div></div></div></section>
 <section class="cta" id="install"><h2>Your next trail<br>starts here.</h2><p>Try the invited iPhone or Android beta.</p><div class="install-choices"><article class="install-choice"><h3>iPhone · TestFlight</h3><p>Install TestFlight and join the beta. Then open your personal Syber Trails invitation.</p><a class="pill" href="https://testflight.apple.com/join/94DAagR4" rel="noopener noreferrer">Open TestFlight</a></article><article class="install-choice"><h3>Android · Google Play</h3><p>Accept your tester-group invitation with your Google Play account, then opt in to the beta.</p><a class="pill" href="https://play.google.com/apps/testing/com.avadutala.sybertrails" rel="noopener noreferrer">Open Google Play beta</a></article></div><a class="install-help" href="/download.html">Installation help &amp; eligibility</a><div class="actions" style="margin-top:24px"><a class="pill ghost" href="/demos.html">See the app</a> <a class="pill ghost" href="https://www.sybertrails.com/signin.html">Sign in on the web</a></div></section>
-<p class="footnote">Animations are illustrations of the mobile experience, not live member data. Features vary with beta build, connectivity and permissions.</p></main><footer class="site-footer"><span>© 2026 Syber Trails</span><nav aria-label="Footer"><a href="/support.html">Contact &amp; support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:feedback@sybertrails.com">Feedback</a></nav></footer><script src="/site-v7.js" defer></script></body></html>
+<p class="footnote">Animations are illustrations of the mobile experience, not live member data. Features vary with beta build, connectivity and permissions.</p></main><footer class="site-footer"><span>© 2026 Syber Trails</span><nav aria-label="Footer"><a href="/support.html">Contact &amp; support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:feedback@sybertrails.com">Feedback</a></nav></footer><script src="/site-v7.js" defer></script><script>
+(() => {
+'use strict';
+// Illustrations only. No rider requests, audio, telemetry or persistent state.
+const $=q=>document.querySelector(q), all=q=>Array.from(document.querySelectorAll(q));
+const routes=[
+ ['Coyote Kick','0.84 mi · ↑ 142 ft',218,231,8,12,186,'M22 173 Q83 170 123 142 T208 132 C258 142 285 66 325 85 S399 130 431 91 S513 76 578 42'],
+ ['Sunset Spur','1.12 mi · ↑ 96 ft',303,312,5,24,143,'M22 130 Q68 91 123 113 T195 153 Q234 159 278 117 S345 131 402 86 S495 128 578 67'],
+ ['Ridgeline Rush','1.46 mi · ↑ 274 ft',407,425,6,9,218,'M22 181 Q85 140 125 151 T193 121 Q218 83 251 108 T342 98 Q379 51 423 63 T490 81 Q527 75 578 29']
+];
+const shots=[
+ ['07:15 · Hawes','Three friends. One trail.','The morning starts at the trailhead.'],
+ ['07:41 · Coyote Kick','Up the switchbacks.','The crew climbs 142 feet in less than a mile.'],
+ ['07:45 · Personal record','3:38 on Coyote Kick.','Thirteen seconds faster than your previous best.'],
+ ['09:10 · Back at the trailhead','The whole crew rolls in.','Three riders, 12 miles and one last stretch together.']
+];
+const motion=$('[data-motion-toggle]'), reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const areas=all('.trails button'), scopes=all('.compare button'), cuts=all('#cuts button');
+const time=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
+let chosen=false,area=0,world=0,step=-1,shot=-1,seg=0,film=0,raf=0,last=0;
+const active=new Set();
+function select(buttons,i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))}
+function board(){
+ const [, ,now,old,count,rank,total]=routes[area];
+ select(scopes,world);
+ const rows=world?[[rank-1,'Maya',now-3],[rank,'You · '+rank+' of '+total,now],[rank+1,'Alex',now+4]]:[[1,'Today · New best',now],[2,'Previous best',old],[3,'Earlier ride',old+11]];
+ $('#positions').innerHTML=rows.map(([r,label,t])=>'<div class="rankline '+(t===now?'me':'')+'"><b>#'+r+'</b><span>'+label+'</span><strong>'+time(t)+'</strong></div>').join('');
+}
+function setArea(i){
+ area=i;select(areas,i);const [name,distance,,,,,,path]=routes[i];
+ $('.skyhead h3').textContent=name;$('#seg-distance').textContent=distance;
+ $('#slope').setAttribute('d',path+' L600 32 V215 H0 V182 Z');
+ for(const id of ['#profile','#effort'])$(id).setAttribute('d',path);
+ seg=0;step=-1;board();ride();
+}
+function ride(){
+ const t=reduce.matches?11:seg;
+ const k=t<3?0:t<9?1:2;
+ if(k!==step){
+  if(!chosen){world=Number(k===2);board()}
+  step=k;const [name,,now,old,count]=routes[area];
+  $('#cue-text').textContent=[name+' ahead · '+count+' prior rides','Your best here was '+time(old)+'.','New best · '+time(now)+' · '+(old-now)+' seconds faster'][k];
+ }
+ const p=Math.min(1,Math.max(0,(t-2)/7)),path=$('#profile'),pos=path.getPointAtLength(p*path.getTotalLength());
+ $('#pace').setAttribute('transform','translate('+pos.x+' '+pos.y+')');
+ $('#effort').style.strokeDasharray=p+' 1';
+}
+function reel(){
+ const i=Math.floor(film/4);
+ if(i!==shot){
+  shot=i;select(cuts,i);
+  ['#stamp','#scene-title','#subtitle'].forEach((id,j)=>$(id).textContent=shots[i][j]);
+ }
+ const clock='00:'+String(Math.floor(film)).padStart(2,'0')+' / 00:16';
+ if($('#counter').textContent!==clock)$('#counter').textContent=clock;
+ $('#trace').style.strokeDasharray=(reduce.matches?1:Math.min(1,.06+film/12))+' 1';
+ cuts.forEach((b,j)=>b.style.setProperty('--fill',Math.min(100,Math.max(0,(film-4*j)*25))+'%'));
+}
+function tick(ms){
+ const dt=last?Math.min(.1,(ms-last)/1000):0;last=ms;
+ if(active.has('segments')){seg=(seg+dt)%14;ride()}
+ if(active.has('reel')){film=(film+dt)%16;reel()}
+ raf=requestAnimationFrame(tick);
+}
+function sync(){
+ cancelAnimationFrame(raf);last=0;
+ if(active.size&&!document.hidden&&!reduce.matches&&motion.getAttribute('aria-pressed')!=='true')raf=requestAnimationFrame(tick);
+}
+areas.forEach((b,i)=>b.onclick=()=>setArea(i));
+scopes.forEach((b,i)=>b.onclick=()=>{chosen=true;world=i;board()});
+cuts.forEach((b,i)=>b.onclick=()=>{film=4*i;reel()});
+setArea(0);reel();
+const observer=new IntersectionObserver(entries=>{
+ for(const e of entries)if(e.isIntersecting)active.add(e.target.id);else active.delete(e.target.id);
+ sync();
+});
+observer.observe($('#segments'));observer.observe($('#reel'));
+new MutationObserver(sync).observe(motion,{attributes:true,attributeFilter:['aria-pressed']});
+document.addEventListener('visibilitychange',sync);
+reduce.addEventListener('change',()=>{ride();reel();sync()});
+})();
+</script></body></html>
