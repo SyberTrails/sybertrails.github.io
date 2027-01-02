@@ -101,28 +101,39 @@
 @media(max-width:480px){.voice-orbit-inner i{width:4px}.hero .actions{gap:7px}}
 @media(min-aspect-ratio:1101/1000) and (max-aspect-ratio:6/5){.hero-content{width:60vw}.hero-bg{background-position:98% 45%}.hero h1{font-size:6.4vw}}
 @media(max-height:560px) and (orientation:landscape){.hero h1{font-size:min(6.4vw,11.5dvh)}}
-.feature-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:min(100%,540px)}
-.feature-links a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:6px 2px;border:1px solid #ebffdf59;border-radius:99px;background:#11251db8;color:#f3f8ee;font-weight:600;font-size:clamp(13px,1.25vw,16px);line-height:1.15;text-align:center}
-.feature-links a:focus-visible,.feature-links a:active{background:var(--green);color:var(--ink)}
-@media(hover:hover){.feature-links a:hover{background:var(--green);color:var(--ink)}}
-@media(max-aspect-ratio:11/10){
- .feature-links{width:100%;max-width:650px;gap:6px}
- .feature-links a{font-size:clamp(12px,3.4vw,16px)}
- .hero p.lead{margin:.65em 0 1em}
+.feature-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 0;width:min(100%,535px);padding:6px 0;background:#081c16ad;border-radius:22px}
+.feature-links a{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;min-height:48px;padding:6px 0;border-radius:16px;color:#f3f8ee;font-size:clamp(13px,1.05vw,16px);line-height:1.2;font-weight:600}
+.feature-links svg{width:44px;height:32px;overflow:visible;filter:drop-shadow(0 2px 3px #0003)}
+.feature-links a:is(:active,:focus-visible){background:#ffffff14;color:var(--green)}
+@media(hover:hover){.feature-links a:hover{background:#ffffff0c;color:var(--green)}}
+@media(prefers-reduced-motion:no-preference){
+ .feature-links svg{transition:transform .22s cubic-bezier(.2,1.7,.5,1)}
+ .feature-links a:is(:hover,:focus-visible) svg{transform:translateY(-3px) rotate(-5deg) scale(1.12)}
+ .feature-links a:active svg{transform:scale(.89)}
 }
-@media(max-width:365px){.feature-links{gap:4px}.feature-links a{font-size:11.5px}.hero-content{padding-inline:4vw}.hero h1{font-size:min(9.8vw,5.8svh)}}
-@media(orientation:landscape) and (max-height:420px){
+.to-top{display:inline-flex;gap:4px;align-items:center;justify-content:center;min-height:44px;color:var(--green);font-size:14px;font-weight:700;visibility:hidden}
+.to-top.shown{visibility:visible}
+@media(max-width:380px){.revamp-header .brand img:first-child{display:none}}
+@media(max-aspect-ratio:11/10){
+ .feature-links{width:100%;max-width:640px;gap:6px 0;padding:0;background:none}
+ .feature-links a{font-size:clamp(11.5px,3.2vw,16px);letter-spacing:-.02em}
+ .hero-content{padding-inline:4vw}
+ .hero p.lead{margin:.55em 0 .65em}
+ .hero h1{font-size:min(10vw,5.6svh,105px)}
+}
+@media(max-height:720px){
+ .feature-links svg{width:36px;height:26px}
+ .feature-links{row-gap:2px}
+ .feature-links a{gap:3px;padding-block:3px}
+}
+@media(orientation:landscape) and (max-height:480px){
  .hero{padding-block:8px}
  .hero .eyebrow{margin-bottom:5px}
  .hero p.lead{margin:6px 0 8px}
- .feature-links{gap:4px}
+ .feature-links{padding:0}
  .feature-links a{font-size:12px}
 }
-@media(max-width:430px){
- .feature-links a{letter-spacing:-.025em;font-size:clamp(11px,3.12vw,13.5px)}
- .hero-content{padding-inline:4vw}
-}
-</style><link rel="stylesheet" href="/navigation-v8.css"></head><body><a class="skip" href="#top">Skip to content</a><header class="revamp-header"><div class="nav"><a href="/" class="brand" aria-label="Syber Trails home"><img src="/assets/icon.png" alt=""><img src="/assets/wordmark.png" alt="Syber Trails"></a><nav class="links" aria-label="Main navigation"><a href="/">Home</a><a href="/demos.html">App demos</a><a href="/support.html">Contact</a></nav><div class="nav-actions"><a class="sign-link" href="https://www.sybertrails.com/signin.html">Sign in</a></div><details class="menu"><summary aria-label="Navigation menu">☰</summary><nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/demos.html">App demos</a><a href="/support.html">Contact</a></nav></details></div></header><main id="top"><section class="hero"><div class="hero-bg"></div><div class="hero-content"><p class="eyebrow">Mountain biking &amp; hiking</p><h1>Every trail.<br>Better together.</h1><p class="lead">Find your next trail and make it yours, solo or with friends.</p><nav class="feature-links" aria-label="Homepage sections"><a href="#explore">Explore</a><a href="#together">Together</a><a href="#communicate">Voice</a><a href="#segments">Segments</a><a href="#replay">Replay</a><a href="#story">Films</a><a href="#progress">Progress</a><a href="#install">Get app</a></nav></div></section>
+</style><link rel="stylesheet" href="/navigation-v8.css"></head><body><a class="skip" href="#top">Skip to content</a><header class="revamp-header"><div class="nav"><a href="/" class="brand" aria-label="Syber Trails home"><img src="/assets/icon.png" alt=""><img src="/assets/wordmark.png" alt="Syber Trails"></a><nav class="links" aria-label="Main navigation"><a href="/">Home</a><a href="/demos.html">App demos</a><a href="/support.html">Contact</a></nav><div class="nav-actions"><a class="to-top" href="#top" aria-label="Back to top and feature shortcuts"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h14M4 12l6-6 6 6M10 7v11"/></svg>Top</a><a class="sign-link" href="https://www.sybertrails.com/signin.html">Sign in</a></div><details class="menu"><summary aria-label="Navigation menu">☰</summary><nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/demos.html">App demos</a><a href="/support.html">Contact</a></nav></details></div></header><main id="top" tabindex="-1"><section class="hero"><div class="hero-bg"></div><div class="hero-content"><p class="eyebrow">Mountain biking &amp; hiking</p><h1>Every trail.<br>Better together.</h1><p class="lead">Find your next trail and make it yours, solo or with friends.</p><nav class="feature-links" aria-label="Homepage sections"><a href="#explore"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="37" cy="12" r="8" fill="#ffbd60"/><path fill="#71c6aa" d="M2 33 16 9l15 24Z"/><path fill="#c4f76d" d="M12 33 31 14l18 19Z"/><path stroke="#173729" d="M23 33q13-6 6-8t2-6"/><path fill="#f5fff2" d="m10 19 6-10 5 9-5-2Z"/></svg><span>Explore</span></a><a href="#together"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="35" cy="12" r="6" fill="#ffac74"/><path fill="#ffac74" d="M24 32v-4a11 11 0 0 1 22 0v4Z"/><circle cx="18" cy="10" r="7" fill="#93dcff"/><path fill="#93dcff" stroke="#11251d" d="M4 33v-3a14 13 0 0 1 28 0v3Z"/><path stroke="#15343c" d="m13 26 5-4 5 4"/></svg><span>Together</span></a><a href="#communicate"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#c1a3ff" d="M6 14Q6 3 19 3h15q12 0 12 12v3q0 11-12 11H22l-9 6v-7Q6 26 6 18Z"/><path stroke="#261844" d="M15 15v3m5-6v9m6-13v16m6-13v9m5-6v3"/></svg><span>Voice</span></a><a href="#segments"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path stroke="#ffcd72" stroke-width="4" d="M9 30q0-11 14-10t17-10"/><path stroke="#ff9467" d="M38 16V3l10 4-10 3"/><circle cx="9" cy="30" r="4" fill="#f4fff0"/><circle cx="26" cy="20" r="4" fill="#ff9960" stroke="#173729"/></svg><span>Segments</span></a><a href="#replay"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path stroke="#68ddc4" stroke-width="4" d="M11 16a15 15 0 1 1 2 11M5 9l5 8 8-6"/><path fill="#e6ff9b" d="M22 11v15l12-8Z"/></svg><span>Replay</span></a><a href="#story"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="12" width="38" height="21" rx="4" fill="#ff927f"/><path fill="#ffe2b1" d="M6 5 43 0l1 8-37 5Z"/><path stroke="#602c32" d="m12 5 5 6m5-8 5 6m5-7 5 6"/><path fill="#52212b" d="M22 17v12l10-6Z"/></svg><span>Films</span></a><a href="#progress"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path stroke="#91ccff" stroke-width="7" d="M11 31v-4m10 4v-9m10 9V19m10 12V12"/><path stroke="#c5f86f" d="m5 20 12-10 7 3L38 3M30 3h8v7"/></svg><span>Progress</span></a><a href="#install"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="2" width="24" height="33" rx="6" fill="#b8ec79"/><path stroke="#123827" d="M26 9v13m-6-5 6 6 6-6M23 30h6"/></svg><span>Get app</span></a></nav></div></section>
 <div class="motion-controls"><button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false">Pause animations</button></div>
 <section class="chapter light" id="explore" data-type="explore"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">Explore</p><h2>Find your next adventure.</h2><p>Discover new trails, plan a route and invite your crew before you set off.</p></div><div class="scene"><canvas data-scene="explore" role="img" aria-label="Illustration of a route gradually being drawn over a topographic map"></canvas><div class="scene-label"><i class="dot"></i> Trail discovery</div><div class="scene-caption"><span>Trailhead → summit</span></div></div></div></section>
 <section class="chapter" id="together" data-type="group"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">Ride and hike together</p><h2>Your crew.<br>In sight.</h2><p>Stay connected with friends who choose to share their live locations, even when the trail spreads you out.</p></div><div class="scene"><canvas data-scene="group" role="img" aria-label="Animated illustrative map with multiple riders moving along a trail"></canvas><div class="scene-label"><i class="dot"></i> Group location illustration</div><div class="scene-caption"><span>Shared with your crew</span></div></div></div></section>
@@ -249,5 +260,13 @@ observer.observe($('#segments'));observer.observe($('#reel'));
 new MutationObserver(sync).observe(motion,{attributes:true,attributeFilter:['aria-pressed']});
 document.addEventListener('visibilitychange',sync);
 reduce.addEventListener('change',()=>{ride();reel();sync()});
+})();
+</script><script>
+(() => {
+ const link=document.querySelector('.to-top');
+ const update=()=>link.classList.toggle('shown',window.scrollY>80);
+ window.addEventListener('scroll',update,{passive:true});
+ window.addEventListener('pageshow',update);
+ update();
 })();
 </script></body></html>
