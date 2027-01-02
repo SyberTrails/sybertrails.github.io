@@ -50,6 +50,63 @@
 }
 #segments .chapter-copy,#story .chapter-copy{min-width:0}
 #reel{scroll-margin-top:68px}
+/* One screen including the sticky header. The rider occupies x=77–88%, y=29–75% of the image. */
+:root{--mast:64px}
+@media(max-width:900px){:root{--mast:60px}}
+@media(max-width:760px){:root{--mast:58px}}
+.revamp-header .nav{height:var(--mast);padding-left:max(4vw,env(safe-area-inset-left));padding-right:max(4vw,env(safe-area-inset-right))}
+.revamp-header .menu{position:relative}
+.revamp-header .menu summary{list-style:none;cursor:pointer}
+.revamp-header .menu summary::-webkit-details-marker{display:none}
+.revamp-header .menu[open] nav{position:absolute;right:0;top:calc(100% + 6px);display:grid;gap:2px;max-height:calc(100dvh - 76px);overflow:auto;background:#18291f;padding:8px;border:1px solid #ffffff26;border-radius:15px;box-shadow:0 20px 55px #0008}
+.revamp-header .menu nav a{display:flex;align-items:center;padding:10px 12px;min-height:44px}
+.revamp-header .menu nav a:hover{background:#ffffff12}
+.hero{background:#09150f;min-height:calc(100vh - var(--mast));min-height:calc(100dvh - var(--mast));padding:6vw;padding-left:max(6vw,env(safe-area-inset-left));padding-bottom:max(8vh,env(safe-area-inset-bottom));align-items:center}
+.hero-bg{inset:0 0 0 auto;width:100%;max-width:calc((100dvh - var(--mast)) * 2.35);background-position:91% 45%;background-image:linear-gradient(0deg,#08150f80,transparent 42%),url('/assets/trail-hero.webp')}
+.hero:before{background:linear-gradient(90deg,#05120bd6 0%,#05120b75 43%,transparent 76%)}
+.hero-content{width:65vw;max-width:none}
+.hero h1{font-size:clamp(36px,6.9vw,138px);max-width:none;line-height:1}
+.hero p.lead{font-size:clamp(17px,1.8vw,29px);max-width:min(32em,57vw);margin:1em 0 1.3em}
+.hero .actions{gap:10px}
+.hero .pill{min-height:44px;font-size:clamp(14px,1.3vw,17px);padding:11px 20px}
+.hero .ghost{background:#06160e80}
+.scrollhint{bottom:max(18px,env(safe-area-inset-bottom));right:max(5vw,env(safe-area-inset-right))}
+@media(min-aspect-ratio:2/1){.hero-bg{mask-image:linear-gradient(90deg,transparent,#000 24%)}}
+@media(max-aspect-ratio:11/10){
+ .hero{flex-direction:column;align-items:stretch;padding:0}
+ .hero-bg{position:relative;inset:auto;flex:1 0 36vh;flex-basis:36svh;max-width:none;background-position:97% 40%;background-image:linear-gradient(0deg,#09150f 0%,#09150f99 10%,transparent 27%),url('/assets/trail-hero.webp')}
+ .hero:before{display:none}
+ .hero-content{width:100%;margin-top:-3svh;padding:0 5.5vw max(4svh,calc(env(safe-area-inset-bottom) + 14px))}
+ .hero h1{font-size:min(9.9vw,9svh,105px)}
+ .hero .eyebrow{font-size:clamp(10px,1.8vw,14px);margin-bottom:1em}
+ .hero p.lead{max-width:34em;font-size:clamp(16px,2.65vw,25px);margin:.9em 0 1.2em}
+ .hero .pill{font-size:clamp(13px,3.4vw,17px);padding:11px clamp(12px,3.3vw,24px)}
+ .scrollhint{display:none}
+}
+@media(orientation:landscape) and (max-height:560px){
+ .hero{padding-block:16px;padding-right:0}
+ .hero h1{font-size:min(6.65vw,12vh)}
+ .hero p.lead{font-size:clamp(14px,2vw,17px);margin:10px 0 14px}
+ .hero .eyebrow{font-size:11px;margin-bottom:9px}
+ .hero .pill{padding:8px 14px;font-size:13px}
+ .scrollhint{display:none}
+}
+@media(min-width:761px){
+ .chapter-copy h2{font-size:min(4.55vw,61px)}
+}
+@media(max-width:900px){
+ .chapter-inner,.site-footer{padding-left:max(5vw,env(safe-area-inset-left));padding-right:max(5vw,env(safe-area-inset-right))}
+}
+#segments,#story{scroll-margin-top:0}
+#communicate .voice-scene{display:flex;flex-direction:column;justify-content:center;gap:14px;height:auto;min-height:clamp(340px,42vw,560px);padding:60px 14px}
+.voice-scene .voice-orbit{position:relative;top:auto;left:auto;transform:none;width:100%;height:68px;border:0;aspect-ratio:auto}
+.voice-orbit-inner{height:68px}
+.voice-scene .voice-orbit:before,.voice-scene .voice-orbit:after{width:min(84%,350px);height:auto;aspect-ratio:1;inset:50% auto auto 50%;border-radius:50%;transform:translate(-50%,-50%)}
+.voice-scene .voice-orbit:after{width:min(100%,480px)}
+.voice-scene .message{position:relative;bottom:auto;width:min(94%,430px)}
+@media(max-width:480px){.voice-orbit-inner i{width:4px}.hero .actions{gap:7px}}
+@media(min-aspect-ratio:1101/1000) and (max-aspect-ratio:6/5){.hero-content{width:60vw}.hero-bg{background-position:98% 45%}.hero h1{font-size:6.4vw}}
+@media(max-height:560px) and (orientation:landscape){.hero h1{font-size:min(6.4vw,11.5dvh)}}
 </style></head><body><a class="skip" href="#top">Skip to content</a><header class="revamp-header"><div class="nav"><a href="/" class="brand" aria-label="Syber Trails home"><img src="/assets/icon.png" alt=""><img src="/assets/wordmark.png" alt="Syber Trails"></a><nav class="links" aria-label="Main navigation"><a href="#segments">Segments</a><a href="#story">Films</a><a href="/demos.html">App demos</a><a href="/support.html">Contact &amp; support</a></nav><div class="nav-actions"><a class="sign-link" href="https://www.sybertrails.com/signin.html">Sign in</a></div><details class="menu"><summary aria-label="Open menu">☰</summary><nav aria-label="Mobile navigation"><a href="#segments">Segments</a><a href="#story">Films</a><a href="/demos.html">App demos</a><a href="/support.html">Contact &amp; support</a></nav></details></div></header><main id="top"><section class="hero"><div class="hero-bg"></div><div class="hero-content"><p class="eyebrow">Mountain biking &amp; hiking</p><h1>Every trail.<br>Better together.</h1><p class="lead">Discover trails, chase personal bests and turn your adventures into films.</p><div class="actions"><a class="pill" href="#segments">Preview segments</a><a class="pill ghost" href="#install">Get the app</a></div></div><a class="scrollhint" href="#explore">Scroll to explore <span>↓</span></a></section>
 <div class="motion-controls"><button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false">Pause animations</button></div>
 <section class="chapter light" id="explore" data-type="explore"><div class="chapter-inner"><div class="chapter-copy"><p class="eyebrow">Explore</p><h2>Find your next adventure.</h2><p>Discover new trails, plan a route and invite your crew before you set off.</p></div><div class="scene"><canvas data-scene="explore" role="img" aria-label="Illustration of a route gradually being drawn over a topographic map"></canvas><div class="scene-label"><i class="dot"></i> Trail discovery</div><div class="scene-caption"><span>Trailhead → summit</span></div></div></div></section>
